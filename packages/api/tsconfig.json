@@ -1,0 +1,6 @@
+{
+  "extends": "@quick_notes/config/tsconfig.base.json",
+  "compilerOptions": {
+    "noEmit": true
+  }
+}
